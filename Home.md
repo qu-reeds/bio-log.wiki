@@ -1,4 +1,4 @@
-Welcome to the bio-log wiki!
+`qu ⠶ reed ⠶ log ⠶ bio`
 
 # Entries
 
