@@ -21,3 +21,4 @@
 ## 31
 
 - [ ] https://medium.com/draper-esprit-notebook/genomics-synbio-welcome-evonetix-d561a89c5af7
+- [ ] http://asapbio.org/digital-age
