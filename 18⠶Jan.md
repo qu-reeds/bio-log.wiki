@@ -17,3 +17,7 @@
 
 - [ ] https://gizmodo.com/china-has-already-gene-edited-86-people-with-crispr-1822297524
 - [ ] http://www.cs.cmu.edu/~claytronics/software/meld.html
+
+## 31
+
+- [ ] https://medium.com/draper-esprit-notebook/genomics-synbio-welcome-evonetix-d561a89c5af7
