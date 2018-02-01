@@ -2,3 +2,4 @@
 
 - [ ] https://www.technologyreview.com/s/609479/gene-therapy-could-help-people-overcome-meth-addiction/
 - [ ] https://medium.com/@judywawira/are-computers-better-than-doctors-2e07a05ae7ea
+- [ ] https://med.stanford.edu/news/all-news/2018/01/cancer-vaccine-eliminates-tumors-in-mice.html
