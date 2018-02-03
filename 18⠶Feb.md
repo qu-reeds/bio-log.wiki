@@ -7,3 +7,4 @@
 ## 3
 
 - [ ] https://www.thelilyfoundation.org.uk/news/first-patient-licence-granted-mitochondrial-donation/
+- [ ] https://synbiobeta.com/future-shock-world-economic-forum-say-crispr-2/
