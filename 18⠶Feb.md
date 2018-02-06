@@ -16,3 +16,4 @@
 ## 6
 
 - [ ] https://endpts.com/the-endpoints-100-biotech-execs-stampede-into-2018-with-a-cheer-for-the-fda-and-bullish-feelings-on-public-markets-private-investors-and-a-hot-ma-future/
+- [ ] https://www.technologyreview.com/s/610179/a-biotech-ceo-explains-why-he-injected-himself-with-a-diy-herpes-treatment-live-on-stage/
