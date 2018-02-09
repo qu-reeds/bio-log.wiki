@@ -18,3 +18,7 @@
 - [x] https://endpts.com/the-endpoints-100-biotech-execs-stampede-into-2018-with-a-cheer-for-the-fda-and-bullish-feelings-on-public-markets-private-investors-and-a-hot-ma-future/
 - [x] https://medium.com/neodotlife/andrew-hessel-human-genome-project-write-d15580dd0885
 - [x] https://www.technologyreview.com/s/610179/a-biotech-ceo-explains-why-he-injected-himself-with-a-diy-herpes-treatment-live-on-stage/
+
+## 9
+
+- [ ] http://omicsomics.blogspot.co.uk/2018/02/february-2018-clive-brown-webcast-notes.html
