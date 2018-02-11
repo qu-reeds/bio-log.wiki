@@ -22,3 +22,8 @@
 ## 9
 
 - [ ] http://omicsomics.blogspot.co.uk/2018/02/february-2018-clive-brown-webcast-notes.html
+
+## 10
+
+- [ ] http://genestogenomes.org/hyper-conserved-sperm-proteins-can-still-evolve-rapidly/
+- [ ] http://www.newsweek.com/human-eggs-maturity-802279
