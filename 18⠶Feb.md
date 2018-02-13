@@ -27,3 +27,7 @@
 
 - [ ] http://genestogenomes.org/hyper-conserved-sperm-proteins-can-still-evolve-rapidly/
 - [ ] http://www.newsweek.com/human-eggs-maturity-802279
+
+## 13
+
+- [ ] https://cabolabs.com/blog/article/openehr__snomed_ct_a_perfect_combination_for_data_querying-5a440acd0f763.html
