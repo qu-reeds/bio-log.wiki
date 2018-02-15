@@ -31,3 +31,7 @@
 ## 13
 
 - [ ] https://cabolabs.com/blog/article/openehr__snomed_ct_a_perfect_combination_for_data_querying-5a440acd0f763.html
+
+## 15
+
+- [ ] https://www.genengnews.com/gen-articles/sequencing-within-reach/6252
