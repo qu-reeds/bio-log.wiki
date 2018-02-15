@@ -35,3 +35,4 @@
 ## 15
 
 - [ ] https://www.genengnews.com/gen-articles/sequencing-within-reach/6252
+- [ ] https://endpts.com/roche-pays-1-9b-for-ex-googlers-tech-startup-flatiron-health/
