@@ -36,3 +36,4 @@
 
 - [ ] https://www.genengnews.com/gen-articles/sequencing-within-reach/6252
 - [x] https://endpts.com/roche-pays-1-9b-for-ex-googlers-tech-startup-flatiron-health/
+- [ ] https://gizmodo.com/scientists-made-a-black-box-for-recording-data-from-hum-1823014838
