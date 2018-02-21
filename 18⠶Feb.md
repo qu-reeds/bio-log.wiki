@@ -38,3 +38,13 @@
 - [x] https://endpts.com/roche-pays-1-9b-for-ex-googlers-tech-startup-flatiron-health/
 - [x] https://www.prnewswire.com/news-releases/arterys-receives-first-fda-clearance-for-broad-oncology-imaging-suite-with-deep-learning-300599275.html
 - [ ] https://gizmodo.com/scientists-made-a-black-box-for-recording-data-from-hum-1823014838
+- https://mobile.twitter.com/MoAlQuraishi/status/964174164813754368
+
+## 21
+
+- https://www.wired.com/story/solve-genomics-with-blockchain
+- https://www.npr.org/sections/health-shots/2018/02/21/585336506/doctors-in-china-lead-race-to-treat-cancer-by-editing-genes
+- https://www.theatlantic.com/amp/article/553511/
+- https://medium.com/@travismay/forget-the-amazon-announcement-d92160837f80
+- https://www.princeton.edu/news/2018/02/15/chemists-harness-artificial-intelligence-predict-future-chemical-reactions
+- https://medicalxpress.com/news/2018-02-scientists-low-cost-gene-sequences.html
