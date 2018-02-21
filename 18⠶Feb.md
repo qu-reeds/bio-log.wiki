@@ -48,3 +48,7 @@
 - https://medium.com/@travismay/forget-the-amazon-announcement-d92160837f80
 - https://www.princeton.edu/news/2018/02/15/chemists-harness-artificial-intelligence-predict-future-chemical-reactions
 - https://medicalxpress.com/news/2018-02-scientists-low-cost-gene-sequences.html
+
+## 22
+
+- [ ] https://www.bioverlay.org/post/welcome/
